@@ -6,12 +6,12 @@ This project is a lightweight and ready-to-use boilerplate for building web appl
 
 ### What's Included?
 
-*   **Web Framework:** Uses the robust `gorilla/mux` for routing, providing flexibility in handling HTTP requests.
-*   **Database:** Integrated with `GORM`, a powerful ORM for Go, and is set up to use a `SQLite` database out of the box.
+*   **Web Framework:** Uses `gorilla/mux` for routing, providing flexibility in handling HTTP requests.
+*   **Database:** Integrated with `GORM`, an ORM for Go, and is set up to use a `SQLite` database out of the box. Can be modified to use others DB's of your choice.
 *   **Frontend Interactivity:** Includes [HTMX](https://htmx.org/) to allow for modern, dynamic user interfaces with minimal or no JavaScript.
 *   **Live Reloading:** Development is streamlined with `Air`, which automatically rebuilds and restarts the application whenever you make changes to the code.
 *   **Templating:** Utilizes Go's standard `html/template` engine for rendering dynamic HTML pages.
-*   **Static Files:** Serves static assets like CSS, JavaScript, and images from the `web/static` directory.
+*   **Static Files:** Serves static assets like CSS and images from the `web/static` directory.
 *   **Configuration:** Manages environment variables for application settings (e.g., port, database URL) via a `.env` file.
 *   **Structured Layout:** The code is organized into a clean and maintainable structure, separating concerns like database logic, request handlers, and application configuration.
 
@@ -24,8 +24,9 @@ This project is a lightweight and ready-to-use boilerplate for building web appl
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/go-webapp-boilerplate.git
-   cd go-webapp-boilerplate
+   git clone --branch go-webapp https://github.com/slate20/boilerplates.git
+   mv boilerplates <insert-desired-directory-name>
+   cd <your-directory-name>
    ```
 
 2. **Install dependencies:**

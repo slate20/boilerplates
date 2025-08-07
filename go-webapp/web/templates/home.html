@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Go Web App</title>
+	<link rel="stylesheet" href="/static/styles.css">
+	<script src="https://unpkg.com/htmx.org@2.0.4"></script>
+</head>
+
+<body>
+	<h1>Welcome to your Go Web App!</h1>
+	<p>Find this page in /web/templates/home.html</p>
+
+	<h2>HTMX Interaction Check:</h2>
+	<button hx-get="/btn-click" hx-target="#message" hx-swap="outerHTML">
+		Click Me!
+	</button>
+
+	<div id="message">
+		Go ahead, click it.
+	</div>
+</body>
+
+</html>
